@@ -1,0 +1,16 @@
+.topo {
+    background-color: #198754;
+    padding: 10px;
+    width: 100%;
+}
+
+.topo a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.titulo-topo {
+    font-weight: bold;
+    font-size: 20px;
+}
